@@ -1,6 +1,6 @@
 # Welcome to the Live3D wiki!
 
-* [Hyperstereo]
+* [Hyperstereo](HyperStereo)
 * [Approaches]
   * [Analog]
   * [Digital]
